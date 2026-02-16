@@ -29,26 +29,34 @@ git clone https://github.com/techolasmern/multer-fullstack.git .
 ## Install dependencies:
 
 # Install frontend dependencies
+```bash
 cd client
 npm install
+```
 
 # Install backend dependencies
-cd ../server
+```bash
+cd server
 npm install
+```
 
 # Run frontend
+```bash
 cd client
 npm run dev
+```
 
 # Run backend
+```bash
 cd server
 npm start
+```
 
-# Upload a file
-# Open browser and go to http://localhost:5173
-# Click on "Choose File" and select a file to upload
-# Click on "Upload"
-# The file will be uploaded to the server and you will see a success message
+Upload a file
+Open browser and go to http://localhost:5173
+Click on "Choose File" and select a file to upload
+Click on "Upload"
+The file will be uploaded to the server and you will see a success message
 
 ## 🔗 API Endpoint
 
